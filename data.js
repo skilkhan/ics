@@ -79,13 +79,13 @@ const PI = {
    group: "postdoc" | "phd" | "ms" | "undergrad" */
 const PEOPLE = [
   { name: "Mohad Tanveer", group: "phd", status: "current", photo: "mohad-tanveer.jpg",
-    topic: "Trustworthy machine learning for lithium-ion battery state-of-health estimation; digital twins for engine structural integrity", email: "" },
+    topic: "", email: "" },
   { name: "Muhammad Umar Elahi", group: "phd", status: "current", photo: "muhammad-umar-elahi.jpg",
     topic: "", email: "" },
   { name: "Muhammad Muzammil Azad", group: "phd", status: "alumni", photo: "muhammad-muzammil-azad.jpg",
-    topic: "Structural health monitoring, non-destructive testing and digital twins; deep learning for knee osteoarthritis", now: "" },
+    topic: "", now: "" },
   { name: "Jun Young Kim", group: "ms", status: "alumni", photo: "jun-young-kim.jpg",
-    topic: "Machine-learning and surrogate-model stress estimation after total knee arthroplasty", now: "" },
+    topic: "", now: "" },
 ];
 
 const RESEARCH = [
