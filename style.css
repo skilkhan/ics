@@ -256,5 +256,6 @@ p { margin: 0 0 1em; }
   .mini-stats div { flex: 1 1 45%; border-bottom: 1px solid var(--line); }
   .recruit { flex-direction: column; align-items: flex-start; }
   .footer-links { justify-content: flex-start; }
+  .lead, .bio, .ko, .card p { text-align: justify; hyphens: auto; }
   .stats { gap: 24px 36px; }
 }
