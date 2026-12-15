@@ -267,7 +267,7 @@
           <h3>${esc(p.name)}</h3>
           <div class="degree">${(p.status === "current" ? "" : "Former ") + LABEL[p.group]}</div>
           ${p.topic ? `<p>${esc(p.topic)}</p>` : ""}
-          ${n ? `<a class="pcount" href="publications.html?q=${encodeURIComponent(p.name)}">${n} paper${n > 1 ? "s" : ""} with the lab →</a>` : ""}
+          ${n ? `<a class="pcount" href="publications.html?q=${encodeURIComponent(p.name)}">View publications →</a>` : ""}
           ${p.now ? `<p class="muted">Now: ${esc(p.now)}</p>` : ""}
           ${p.email ? `<a href="mailto:${esc(p.email)}">${esc(p.email)}</a>` : ""}
         </article>`;
