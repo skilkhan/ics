@@ -1,12 +1,12 @@
 /* =====================================================================
-   iCoRe Lab website — ALL CONTENT LIVES IN THIS FILE.
+   ICS Lab website — ALL CONTENT LIVES IN THIS FILE.
    Edit the values below and the whole site updates. No build step.
    ===================================================================== */
 
 const LAB = {
-  shortName: "iCoRe Lab",
-  name: "Intelligent Collaborative Robotics & Digital Twin Lab",
-  nameKo: "지능형 협동로봇·디지털 트윈 연구실",
+  shortName: "ICS Lab",
+  name: "Intelligent Collaborative Systems Lab",
+  nameKo: "지능형 협업 시스템 연구실",
   department: "Department of Mechanical, Robotics and Energy Engineering",
   university: "Dongguk University",
   address: "30, Pildong-ro 1-gil, Jung-gu, Seoul 04620, Republic of Korea",
@@ -16,16 +16,16 @@ const LAB = {
   tagline:
     "We build digital twins and collaborative robots that people can trust — physically grounded models, explainable AI and robots that work safely alongside humans in factories and operating rooms.",
   welcome:
-    "Welcome to the Intelligent Collaborative Robotics & Digital Twin (iCoRe) Lab at Dongguk University. We combine robot kinematics and dynamics, mathematical modelling and trustworthy machine learning to create virtual replicas of physical systems and to put them to work. Our current focus is on digital twins of robots and engineering systems, and on collaborative robots (cobots) that share space and tasks with people — from human–robot collaboration in manufacturing to robot-assisted surgical navigation. This builds on our track record in prognostics and health management, fault diagnosis of industrial robots, imageless navigated knee arthroplasty validated in cadaveric studies, parallel-manipulator modelling and explainable AI for thermal imaging.",
+    "Welcome to the Intelligent Collaborative Robotics & Digital Twin (ICS) Lab at Dongguk University. We combine robot kinematics and dynamics, mathematical modelling and trustworthy machine learning to create virtual replicas of physical systems and to put them to work. Our current focus is on digital twins of robots and engineering systems, and on collaborative robots (cobots) that share space and tasks with people — from human–robot collaboration in manufacturing to robot-assisted surgical navigation. This builds on our track record in prognostics and health management, fault diagnosis of industrial robots, imageless navigated knee arthroplasty validated in cadaveric studies, parallel-manipulator modelling and explainable AI for thermal imaging.",
   welcomeKo:
-    "동국대학교 iCoRe 연구실은 로봇 기구학·동역학, 수학적 모델링, 신뢰 가능한 인공지능을 융합하여 물리 시스템의 디지털 트윈을 구축하고 활용합니다. 로봇 및 공학 시스템의 디지털 트윈과 사람과 함께 작업하는 협동로봇을 중점 연구하며, 제조 현장의 인간–로봇 협업부터 로봇 보조 수술 내비게이션까지 다룹니다. 이는 고장 예지 및 건전성 관리(PHM), 산업용 로봇 고장 진단, 무영상 내비게이션 무릎 인공관절 수술, 병렬 매니퓰레이터 모델링, 설명 가능한 열화상 인공지능 연구 경험을 기반으로 합니다.",
+    "동국대학교 ICS 연구실은 로봇 기구학·동역학, 수학적 모델링, 신뢰 가능한 인공지능을 융합하여 물리 시스템의 디지털 트윈을 구축하고 활용합니다. 로봇 및 공학 시스템의 디지털 트윈과 사람과 함께 작업하는 협동로봇을 중점 연구하며, 제조 현장의 인간–로봇 협업부터 로봇 보조 수술 내비게이션까지 다룹니다. 이는 고장 예지 및 건전성 관리(PHM), 산업용 로봇 고장 진단, 무영상 내비게이션 무릎 인공관절 수술, 병렬 매니퓰레이터 모델링, 설명 가능한 열화상 인공지능 연구 경험을 기반으로 합니다.",
 };
 
 const PI = {
   name: "Muhammad Sohail",
   degree: "Ph.D., Mechanical Engineering",
-  title: "Assistant Professor",
-  role: "Principal Investigator, iCoRe Lab",
+  title: "Professor",
+  role: "Principal Investigator, ICS Lab",
   photo: "muhammad-sohail.jpg", // add your photo with this file name
   links: {
     scholar: "https://scholar.google.com/citations?user=x-c_mFsAAAAJ&hl=en",
@@ -33,7 +33,7 @@ const PI = {
     linkedin: "https://www.linkedin.com/in/skilkhan/",
   },
   bio:
-    "Prof. Muhammad Sohail is a Professor in the Department of Mechanical, Robotics and Energy Engineering at Dongguk University, where he leads the iCoRe Lab. He received his Ph.D. from Dongguk University in 2024 with a thesis on AI-enhanced osteoarthritis diagnosis for computer-assisted knee arthroplasty, followed by postdoctoral research in the same department. Trained in mechatronics, design and manufacturing, and vibration, control and automation, his work spans the analytical modelling of parallel manipulators, imageless navigated knee arthroplasty — including six Korean patent filings — prognostics and health management, fault diagnosis of industrial robots, and explainable AI for infrared thermography. His lab now focuses on digital twins and collaborative robots. He has published 17 journal articles, most in SCIE Q1 journals, and 24 conference papers.",
+    "Prof. Muhammad Sohail is a Professor in the Department of Mechanical, Robotics and Energy Engineering at Dongguk University, where he leads the ICS Lab. He received his Ph.D. from Dongguk University in 2024 with a thesis on AI-enhanced osteoarthritis diagnosis for computer-assisted knee arthroplasty, followed by postdoctoral research in the same department. Trained in mechatronics, design and manufacturing, and vibration, control and automation, his work spans the analytical modelling of parallel manipulators, imageless navigated knee arthroplasty — including six Korean patent filings — prognostics and health management, fault diagnosis of industrial robots, and explainable AI for infrared thermography. His lab now focuses on digital twins and collaborative robots. He has published 17 journal articles, most in SCIE Q1 journals, and 24 conference papers.",
   interests: [
     "Digital twins of robots & engineering systems",
     "Collaborative robots & human–robot interaction",
@@ -52,7 +52,7 @@ const PI = {
       note: "Dissertation: pH control of chemical plant using Peripheral Interface Microcontroller · Advisor: Prof. Khuram Saleem" },
   ],
   experience: [
-    { position: "Assistant Professor", place: "Department of Mechanical, Robotics and Energy Engineering, Dongguk University, Seoul, Korea", year: "2026 – Present" },
+    { position: "Professor", place: "Department of Mechanical, Robotics and Energy Engineering, Dongguk University, Seoul, Korea", year: "2026 – Present" },
     { position: "Postdoctoral Researcher", place: "Department of Mechanical, Robotics and Energy Engineering, Dongguk University, Seoul, Korea", year: "2024 – 2026" },
     { position: "Part-time Lecturer", place: "National University of Sciences and Technology (NUST), MCE Campus, Risalpur, Pakistan", year: "2017 – 2019" },
   ],
@@ -302,7 +302,7 @@ const PUBLICATIONS = [
 /* News / Notice — newest first. date: "YYYY.MM" or "YYYY" */
 const NEWS = [
   { date: "2026.11", tag: "Talk", text: "Presented unsupervised fault diagnosis of industrial robots using density-based clustering at the KSME Annual Meeting 2026, Jeju." },
-  { date: "2026", tag: "Lab", text: "Prof. Muhammad Sohail appointed Assistant Professor; the iCoRe Lab launches with a focus on digital twins and collaborative robots." },
+  { date: "2026", tag: "Lab", text: "Prof. Muhammad Sohail appointed Professor; the ICS Lab launches with a focus on digital twins and collaborative robots." },
   { date: "2026", tag: "Paper", text: "Explainable ensemble learning for human age prediction from a new clinical full-body thermal imaging dataset published in <em>Journal of Clinical Medicine</em>." },
   { date: "2026.05", tag: "Talk", text: "Presented explainable-AI interpretation of age estimation from full-body infrared thermography at KSME 2026, Yeosu." },
   { date: "2026.05", tag: "Paper", text: "Ph.D. student Mohad Tanveer's work on trustworthy ML for lithium-ion battery state-of-health estimation published in <em>Mathematics</em>." },
