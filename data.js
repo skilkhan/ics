@@ -12,7 +12,7 @@ const LAB = {
   address: "30, Pildong-ro 1-gil, Jung-gu, Seoul 04620, Republic of Korea",
   addressKo: "(04620) 서울특별시 중구 필동로 1길 30, 동국대학교",
   office: "", // e.g. "Wonheung Hall, Room 000" — leave "" to hide
-  email: "sohail@dgu.ac.kr",
+  email: "muhammadsohail@dongguk.edu  ||  sohail@dgu.ac.kr",
   tagline:
     "We build digital twins and collaborative robots that people can trust — physically grounded models, explainable AI and robots that work safely alongside humans in factories and operating rooms.",
   welcome:
