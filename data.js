@@ -23,7 +23,6 @@ const LAB = {
 
 const PI = {
   name: "Muhammad Sohail",
-  emails: ["muhammadsohail@dongguk.edu", LAB.email],
   degree: "Ph.D., Mechanical Engineering",
   title: "Professor",
   role: "Principal Investigator, ICS Lab",
@@ -78,8 +77,13 @@ const PI = {
 };
 
 /* People — grouped by degree. status: "current" | "alumni"
-   group: "postdoc" | "phd" | "ms" | "undergrad" */
-const PEOPLE = [];
+   group: "postdoc" | "phd" | "ms" | "postgraduate" | "undergrad" */
+const PEOPLE = [
+  { name: "Seong Hyeon Jeon", group: "postgraduate", status: "current", photo: "seong-hyeon-jeon.webp", photoHasCaption: true,
+    topic: "", email: "" },
+  { name: "Jun Young Kim", group: "ms", status: "alumni", photo: "jun-young-kim.jpg",
+    topic: "", now: "" },
+];
 
 const RESEARCH = [
   {

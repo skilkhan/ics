@@ -145,6 +145,8 @@ p { margin: 0 0 1em; }
 .people-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 22px; }
 .person { border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; text-align: center; background: #fff; }
 .person .avatar { margin: 0 auto 14px; width: 132px; }
+/* Keep the name printed below a portrait outside the frame. */
+.person .avatar.captioned img { transform-origin: top center; transform: scale(1.2); }
 .person h3 { margin-bottom: .15em; }
 .person .degree { color: var(--accent); font-weight: 600; font-size: .85rem; margin-bottom: .6em; }
 .person p { font-size: .88rem; color: var(--muted); margin: 0 0 .4em; }

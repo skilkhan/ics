@@ -266,16 +266,16 @@
     },
 
     people() {
-      const order = ["postdoc", "phd", "ms", "undergrad"];
-      const LABEL = { postdoc: "Postdoctoral Researcher", phd: "Ph.D. Student", ms: "M.S. Student", undergrad: "Undergraduate Researcher" };
-      const GROUP = { postdoc: "Postdoctoral Researchers", phd: "Ph.D. Students", ms: "M.S. Students", undergrad: "Undergraduate Researchers" };
-      const ALUM = { postdoc: "Postdoctoral Alumni", phd: "Ph.D. Alumni", ms: "M.S. Alumni", undergrad: "Undergraduate Alumni" };
+      const order = ["postdoc", "phd", "ms", "postgraduate", "undergrad"];
+      const LABEL = { postdoc: "Postdoctoral Researcher", phd: "Ph.D. Student", ms: "M.S. Student", postgraduate: "Postgraduate Student", undergrad: "Undergraduate Researcher" };
+      const GROUP = { postdoc: "Postdoctoral Researchers", phd: "Ph.D. Students", ms: "M.S. Students", postgraduate: "Postgraduate Students", undergrad: "Undergraduate Researchers" };
+      const ALUM = { postdoc: "Postdoctoral Alumni", phd: "Ph.D. Alumni", ms: "M.S. Alumni", postgraduate: "Postgraduate Alumni", undergrad: "Undergraduate Alumni" };
       const papers = (name) => PUBLICATIONS.filter((p) => p.authors.split(", ").includes(name) && p.type !== "patent").length;
       const person = (p) => {
         const n = papers(p.name);
         return `
         <article class="person">
-          ${avatar(p.photo, p.name)}
+          ${avatar(p.photo, p.name, p.photoHasCaption ? "captioned" : "")}
           <h3>${esc(p.name)}</h3>
           <div class="degree">${(p.status === "current" ? "" : "Former ") + LABEL[p.group]}</div>
           ${p.topic ? `<p>${esc(p.topic)}</p>` : ""}
