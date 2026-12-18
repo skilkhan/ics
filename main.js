@@ -7,6 +7,11 @@
   const ext = (href, text, cls = "") => `<a class="${cls}" href="${esc(href)}" target="_blank" rel="noopener">${text}</a>`;
 
   /* ---------- Data helpers ---------- */
+  // Keep the credential out of publication author matching.
+  const piName = esc([PI.name, PI.credential].filter(Boolean).join(", "));
+  const piTitle = esc([PI.title, PI.role].filter(Boolean).join(" · "));
+  const emailLink = (email) => `<a href="mailto:${esc(email)}">${esc(email)}</a>`;
+  const labeledEmail = (email) => `Email: ${emailLink(email)}`;
   const published = (p) => !p.status || !/review|progress/i.test(p.status);
   const journals = PUBLICATIONS.filter((p) => p.type === "journal");
   const conferences = PUBLICATIONS.filter((p) => p.type === "conference");
@@ -55,7 +60,7 @@
       </div>
       <div class="footer-contact">
         <div>${esc(LAB.address)}</div>
-        <a href="mailto:${esc(LAB.email)}">${esc(LAB.email)}</a>
+        <div class="mail">${labeledEmail(LAB.email)}</div>
         <div class="footer-links">
           ${PI.links.scholar ? ext(PI.links.scholar, "Google Scholar") : ""}
           ${PI.links.orcid ? ext(PI.links.orcid, "ORCID") : ""}
@@ -117,11 +122,23 @@
 
   const recruiting = () =>
     RECRUITING.open
-      ? `<aside class="recruit"><div><strong>Join us.</strong> ${esc(RECRUITING.text)} <a href="mailto:${esc(LAB.email)}">${esc(LAB.email)}</a>.</div><a class="btn primary" href="mailto:${esc(LAB.email)}?subject=Application%20to%20${encodeURIComponent(LAB.shortName)}">Apply by email</a></aside>`
+      ? `<aside class="recruit"><div><strong>Join us.</strong> ${esc(RECRUITING.text)}<div class="mail">${labeledEmail(LAB.email)}</div></div><a class="btn primary" href="mailto:${esc(LAB.email)}?subject=Application%20to%20${encodeURIComponent(LAB.shortName)}">Apply by email</a></aside>`
       : "";
 
   const pageHead = (title, sub = "") =>
     `<section class="page-head"><div class="wrap"><h1>${title}</h1>${sub ? `<p>${sub}</p>` : ""}</div></section>`;
+
+  const piCard = (wide = false) => `
+    <article class="pi-card${wide ? " wide" : ""}">
+      ${avatar(PI.photo, PI.name, "lg")}
+      <div>
+        <div class="pi-name">${piName}</div>
+        <div class="pi-title">${piTitle}</div>
+        <div class="muted">${wide ? esc(LAB.department) + "<br>" : ""}${esc(LAB.university)}</div>
+        <div class="mail">${labeledEmail(LAB.email)}</div>
+        <a class="more" href="muhammad-sohail">View profile →</a>
+      </div>
+    </article>`;
 
   const profileSources = () => `
     <p class="link-row">
@@ -170,15 +187,7 @@
               <p class="ko" lang="ko">${esc(LAB.welcomeKo)}</p>
             </div>
             <aside>
-              <a class="pi-card" href="muhammad-sohail">
-                ${avatar(PI.photo, PI.name, "lg")}
-                <div>
-                  <div class="pi-name">Prof. ${esc(PI.name)}</div>
-                  <div class="muted">${esc(PI.title)} · ${esc(PI.role)}</div>
-                  <span class="mail">${esc(LAB.email)}</span>
-                  <span class="more">View profile →</span>
-                </div>
-              </a>
+              ${piCard()}
               ${profileSources()}
               <div class="highlights">
                 <p class="kicker">Recent honours</p>
@@ -225,7 +234,7 @@
       const block = (title, html, cls = "") => (html ? `<section class="cv-block ${cls}"><h2>${title}</h2>${html}</section>` : "");
       const L = PI.links;
       const emailLinks = (PI.emails || [LAB.email])
-        .map((email) => `<a href="mailto:${esc(email)}">${esc(email)}</a>`)
+        .map(labeledEmail)
         .join("<br>");
       const links = [
         L.university && ext(L.university, "Dongguk profile", "btn ghost sm"),
@@ -239,10 +248,10 @@
           <div class="pi-profile">
             ${avatar(PI.photo, PI.name, "xl")}
             <div>
-              <h2 class="pi-big">Prof. ${esc(PI.name)}</h2>
-              <p class="pi-title">${esc(PI.title)} · ${esc(PI.role)}</p>
+              <h2 class="pi-big">${piName}</h2>
+              <p class="pi-title">${piTitle}</p>
               <p class="muted">${esc(PI.degree)}<br>${esc(LAB.department)}<br>${esc(LAB.university)}, ${esc(LAB.address)}</p>
-              <p style="overflow-wrap: anywhere"><strong>Email</strong><br>${emailLinks}</p>
+              <p class="mail">${emailLinks}</p>
               ${LAB.office ? `<p>Office: ${esc(LAB.office)}</p>` : ""}
               <div class="link-row">${links}</div>
             </div>
@@ -281,7 +290,7 @@
           ${p.topic ? `<p>${esc(p.topic)}</p>` : ""}
           ${n ? `<a class="pcount" href="publications?q=${encodeURIComponent(p.name)}">View publications →</a>` : ""}
           ${p.now ? `<p class="muted">Now: ${esc(p.now)}</p>` : ""}
-          ${p.email ? `<a href="mailto:${esc(p.email)}">${esc(p.email)}</a>` : ""}
+          ${p.email ? labeledEmail(p.email) : ""}
         </article>`;
       };
       const groups = (status, labels) =>
@@ -294,15 +303,7 @@
       main.innerHTML = pageHead("People", esc(LAB.name)) + `
         <section class="wrap section">
           <h2>Principal Investigator</h2>
-          <a class="pi-card wide" href="muhammad-sohail">
-            ${avatar(PI.photo, PI.name, "lg")}
-            <div>
-              <div class="pi-name">Prof. ${esc(PI.name)}</div>
-              <div class="muted">${esc(LAB.department)}<br>${esc(LAB.university)}</div>
-              <span class="mail">${esc(LAB.email)}</span>
-              <span class="more">View profile →</span>
-            </div>
-          </a>
+          ${piCard(true)}
           ${profileSources()}
           ${current ? '<h2 class="mt">Current Members</h2>' + current : ""}
           ${alumni ? '<h2 class="mt">Alumni</h2>' + alumni : ""}
@@ -337,7 +338,7 @@
       const years = [...new Set(PUBLICATIONS.map((p) => p.year))].sort((a, b) => b - a);
       const order = { journal: 0, conference: 1, patent: 2 };
       const memberKey = LAB_MEMBERS.length ? ' · <span class="member">underlined</span> = lab members' : "";
-      main.innerHTML = pageHead("Publications", `<strong class="me">Bold</strong> = Prof. Sohail${memberKey} · J = journal, C = conference, P = patent`) + `
+      main.innerHTML = pageHead("Publications", `<strong class="me">Bold</strong> = ${piName}${memberKey} · J = journal, C = conference, P = patent`) + `
         <section class="wrap section">
           <div class="filters">
             <div class="seg" role="tablist">${types.map(([t, l, n], i) => `<button data-type="${t}" ${i === 0 ? 'class="on"' : ""}>${l} <span>${n}</span></button>`).join("")}</div>
@@ -382,13 +383,14 @@
           <div class="contact-card">
             <h2>${esc(LAB.name)}</h2>
             <p class="muted">${esc(LAB.nameKo)}</p>
+            <div class="pi-name"><a href="muhammad-sohail">${piName}</a></div>
+            <div class="pi-title">${piTitle}</div>
             <dl class="kv">
-              <dt>Professor</dt><dd>Prof. ${esc(PI.name)}</dd>
-              <dt>Email</dt><dd><a href="mailto:${esc(LAB.email)}">${esc(LAB.email)}</a></dd>
               ${LAB.office ? `<dt>Office</dt><dd>${esc(LAB.office)}</dd>` : ""}
               <dt>Address</dt><dd>${esc(LAB.department)}<br>${esc(LAB.university)}<br>${esc(LAB.address)}</dd>
               <dt>주소</dt><dd>${esc(LAB.addressKo)}</dd>
             </dl>
+            <div class="mail">${labeledEmail(LAB.email)}</div>
           </div>
           <iframe class="map" title="Map of Dongguk University" loading="lazy" src="https://maps.google.com/maps?q=${encodeURIComponent("Dongguk University Seoul")}&z=15&output=embed"></iframe>
         </section>

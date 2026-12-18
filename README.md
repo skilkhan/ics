@@ -1,6 +1,6 @@
 # ics Lab website
 
-Intelligent Collaborative Robotics & Digital Twin Lab, Dongguk University (Prof. Muhammad Sohail).
+Intelligent Collaborative Robotics & Digital Twin Lab, Dongguk University (Muhammad Sohail, PhD).
 This is a plain static site: HTML, CSS and JavaScript with no build step, ready for GitHub Pages.
 
 ## Updating content

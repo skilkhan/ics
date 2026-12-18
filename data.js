@@ -16,16 +16,17 @@ const LAB = {
   tagline:
     "We build digital twins and collaborative robots that people can trust — physically grounded models, explainable AI and robots that work safely alongside humans in factories and operating rooms.",
   welcome:
-    "Prof. Muhammad Sohail leads the Intelligent Collaborative Systems (ICS) Lab at Dongguk University. We study how robots can work safely alongside people in factories and operating rooms. We combine robot kinematics, dynamics and machine learning to build digital twins of robots and other engineering systems. Our research covers industrial robot fault diagnosis, parallel manipulators, surgical navigation for knee replacement and explainable AI for thermal imaging.",
+    "Muhammad Sohail, PhD, leads the Intelligent Collaborative Systems (ICS) Lab at Dongguk University. We study how robots can work safely alongside people in factories and operating rooms. We combine robot kinematics, dynamics and machine learning to build digital twins of robots and other engineering systems. Our research covers industrial robot fault diagnosis, parallel manipulators, surgical navigation for knee replacement and explainable AI for thermal imaging.",
   welcomeKo:
     "동국대학교 ICS 연구실은 로봇 기구학·동역학, 수학적 모델링, 신뢰 가능한 인공지능을 융합하여 물리 시스템의 디지털 트윈을 구축하고 활용합니다. 로봇 및 공학 시스템의 디지털 트윈과 사람과 함께 작업하는 협동로봇을 중점 연구하며, 제조 현장의 인간–로봇 협업부터 로봇 보조 수술 내비게이션까지 다룹니다. 이는 고장 예지 및 건전성 관리(PHM), 산업용 로봇 고장 진단, 무영상 내비게이션 무릎 인공관절 수술, 병렬 매니퓰레이터 모델링, 설명 가능한 열화상 인공지능 연구 경험을 기반으로 합니다.",
 };
 
 const PI = {
-  name: "Muhammad Sohail",
+  name: "Muhammad Sohail", // Publication byline
+  credential: "PhD",
   degree: "Ph.D., Mechanical Engineering",
   title: "Professor",
-  role: "Principal Investigator, ICS Lab",
+  role: "PI · Director of ICS",
   photo: "muhammad-sohail.jpg", // add your photo with this file name
   links: {
     university: "https://pure.dongguk.edu/en/persons/muhammad-sohail/",
@@ -34,7 +35,7 @@ const PI = {
     linkedin: "https://www.linkedin.com/in/skilkhan/",
   },
   bio:
-    "Prof. Muhammad Sohail is a Professor in the Department of Mechanical, Robotics and Energy Engineering at Dongguk University, where he leads the ICS Lab. He received his Ph.D. from Dongguk University in 2024 with a thesis on AI-enhanced osteoarthritis diagnosis for computer-assisted knee arthroplasty, followed by postdoctoral research in the same department. Trained in mechatronics, design and manufacturing, and vibration, control and automation, his work spans the analytical modelling of parallel manipulators, imageless navigated knee arthroplasty — including six Korean patent filings — prognostics and health management, fault diagnosis of industrial robots, and explainable AI for infrared thermography. His lab now focuses on digital twins and collaborative robots. He has published 17 journal articles, most in SCIE Q1 journals, and 24 conference papers.",
+    "Muhammad Sohail, PhD, is a professor in the Department of Mechanical, Robotics and Energy Engineering at Dongguk University, where he leads the ICS Lab. He received his Ph.D. from Dongguk University in 2024 with a thesis on AI-enhanced osteoarthritis diagnosis for computer-assisted knee arthroplasty, followed by postdoctoral research in the same department. Trained in mechatronics, design and manufacturing, and vibration, control and automation, his work spans the analytical modelling of parallel manipulators, imageless navigated knee arthroplasty — including six Korean patent filings — prognostics and health management, fault diagnosis of industrial robots, and explainable AI for infrared thermography. His lab now focuses on digital twins and collaborative robots. He has published 17 journal articles, most in SCIE Q1 journals, and 24 conference papers.",
   interests: [
     "Digital twins of robots & engineering systems",
     "Collaborative robots & human–robot interaction",
@@ -299,7 +300,7 @@ const PUBLICATIONS = [
 /* News / Notice — newest first. date: "YYYY.MM" or "YYYY" */
 const NEWS = [
   { date: "2026.11", tag: "Talk", text: "Presented unsupervised fault diagnosis of industrial robots using density-based clustering at the KSME Annual Meeting 2026, Jeju." },
-  { date: "2026", tag: "Lab", text: "Prof. Muhammad Sohail appointed Professor; the ICS Lab launches with a focus on digital twins and collaborative robots." },
+  { date: "2026", tag: "Lab", text: "Muhammad Sohail, PhD, was appointed professor at Dongguk University. The ICS Lab launched with a focus on digital twins and collaborative robots." },
   { date: "2026", tag: "Paper", text: "Explainable ensemble learning for human age prediction from a new clinical full-body thermal imaging dataset published in <em>Journal of Clinical Medicine</em>." },
   { date: "2026.05", tag: "Talk", text: "Presented explainable-AI interpretation of age estimation from full-body infrared thermography at KSME 2026, Yeosu." },
   { date: "2026.05", tag: "Paper", text: "<em>Mathematics</em> published our study on estimating lithium-ion battery health with machine learning and mathematical modelling." },
@@ -315,5 +316,5 @@ const NEWS = [
 /* Recruiting banner on the home & contact pages. Set open:false to hide. */
 const RECRUITING = {
   open: true,
-  text: "We are looking for motivated M.S., Ph.D. and integrated M.S.–Ph.D. students, postdocs and undergraduate interns interested in digital twins, collaborative robots, robot modelling and control, and trustworthy AI for robotics and medicine. Send your CV and a short statement of interest to",
+  text: "We are looking for motivated M.S., Ph.D. and integrated M.S.–Ph.D. students, postdocs and undergraduate interns interested in digital twins, collaborative robots, robot modelling and control, and trustworthy AI for robotics and medicine. Send your CV and a short statement of interest.",
 };
