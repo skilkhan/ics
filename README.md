@@ -1,4 +1,4 @@
-# iCoRe Lab website
+# ics Lab website
 
 Intelligent Collaborative Robotics & Digital Twin Lab, Dongguk University (Prof. Muhammad Sohail).
 This is a plain static site: HTML, CSS and JavaScript with no build step, ready for GitHub Pages.
@@ -34,12 +34,12 @@ optionally fill in `now: "Company / University"`.
    branch **main**, folder **/(root)**, then **Save**.
 4. After 1–2 minutes the site is live at `https://<your-id>.github.io`.
 
-### Option B: project site at `https://<your-id>.github.io/iCoRe`
-Same steps, but name the repository `iCoRe` (or anything you like).
+### Option B: project site at `https://<your-id>.github.io/ics`
+Same steps, but name the repository `ics` (or anything you like).
 
 ### Using git from the command line
 ```bash
-cd icore-lab-website
+cd ics-lab-website
 git init
 git add .
 git commit -m "Initial lab website"
@@ -53,7 +53,7 @@ Then enable Pages as in step 3 above.
 Edit `data.js` directly on GitHub (open the file, click the pencil icon, then **Commit changes**).
 The site refreshes within a minute or two.
 
-### Optional: custom domain (e.g. icore.dgu.ac.kr)
+### Optional: custom domain (e.g. ics.dgu.ac.kr)
 Ask the university IT office to add a DNS **CNAME** record pointing your subdomain to
 `<your-id>.github.io`, then enter the domain under **Settings → Pages → Custom domain** and tick **Enforce HTTPS**.
 
