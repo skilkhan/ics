@@ -23,6 +23,7 @@ const LAB = {
 
 const PI = {
   name: "Muhammad Sohail",
+  emails: ["muhammadsohail@dongguk.edu", LAB.email],
   degree: "Ph.D., Mechanical Engineering",
   title: "Professor",
   role: "Principal Investigator, ICS Lab",

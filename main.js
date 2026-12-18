@@ -224,6 +224,9 @@
       const tl = (items, fn) => (items.length ? `<ul class="timeline">${items.map(fn).join("")}</ul>` : "");
       const block = (title, html, cls = "") => (html ? `<section class="cv-block ${cls}"><h2>${title}</h2>${html}</section>` : "");
       const L = PI.links;
+      const emailLinks = (PI.emails || [LAB.email])
+        .map((email) => `<a href="mailto:${esc(email)}">${esc(email)}</a>`)
+        .join("<br>");
       const links = [
         L.university && ext(L.university, "Dongguk profile", "btn ghost sm"),
         L.scholar && ext(L.scholar, "Google Scholar", "btn ghost sm"),
@@ -239,7 +242,8 @@
               <h2 class="pi-big">Prof. ${esc(PI.name)}</h2>
               <p class="pi-title">${esc(PI.title)} · ${esc(PI.role)}</p>
               <p class="muted">${esc(PI.degree)}<br>${esc(LAB.department)}<br>${esc(LAB.university)}, ${esc(LAB.address)}</p>
-              <p>Email: <a href="mailto:${esc(LAB.email)}">${esc(LAB.email)}</a>${LAB.office ? ` · ${esc(LAB.office)}` : ""}</p>
+              <p style="overflow-wrap: anywhere"><strong>Email</strong><br>${emailLinks}</p>
+              ${LAB.office ? `<p>Office: ${esc(LAB.office)}</p>` : ""}
               <div class="link-row">${links}</div>
             </div>
           </div>
