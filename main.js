@@ -231,7 +231,7 @@
               <h2 class="pi-big">Prof. ${esc(PI.name)}</h2>
               <p class="pi-title">${esc(PI.title)} · ${esc(PI.role)}</p>
               <p class="muted">${esc(PI.degree)}<br>${esc(LAB.department)}<br>${esc(LAB.university)}, ${esc(LAB.address)}</p>
-              <p>Email:<a href="mailto:${esc(LAB.email)}">${esc(LAB.email)}</a>${LAB.office ? ` · ${esc(LAB.office)}` : ""}</p>
+              <p>Email: <a href="mailto:${esc(LAB.email)}">${esc(LAB.email)}</a>${LAB.office ? ` · ${esc(LAB.office)}` : ""}</p>
               <div class="link-row">${links}</div>
             </div>
           </div>
