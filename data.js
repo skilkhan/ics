@@ -16,7 +16,7 @@ const LAB = {
   tagline:
     "We build digital twins and collaborative robots that people can trust — physically grounded models, explainable AI and robots that work safely alongside humans in factories and operating rooms.",
   welcome:
-    "Welcome to the Intelligent Collaborative Robotics & Digital Twin (ICS) Lab at Dongguk University. We combine robot kinematics and dynamics, mathematical modelling and trustworthy machine learning to create virtual replicas of physical systems and to put them to work. Our current focus is on digital twins of robots and engineering systems, and on collaborative robots (cobots) that share space and tasks with people — from human–robot collaboration in manufacturing to robot-assisted surgical navigation. This builds on our track record in prognostics and health management, fault diagnosis of industrial robots, imageless navigated knee arthroplasty validated in cadaveric studies, parallel-manipulator modelling and explainable AI for thermal imaging.",
+    "Prof. Muhammad Sohail leads the Intelligent Collaborative Systems (ICS) Lab at Dongguk University. We study how robots can work safely alongside people in factories and operating rooms. We combine robot kinematics, dynamics and machine learning to build digital twins of robots and other engineering systems. Our research covers industrial robot fault diagnosis, parallel manipulators, surgical navigation for knee replacement and explainable AI for thermal imaging.",
   welcomeKo:
     "동국대학교 ICS 연구실은 로봇 기구학·동역학, 수학적 모델링, 신뢰 가능한 인공지능을 융합하여 물리 시스템의 디지털 트윈을 구축하고 활용합니다. 로봇 및 공학 시스템의 디지털 트윈과 사람과 함께 작업하는 협동로봇을 중점 연구하며, 제조 현장의 인간–로봇 협업부터 로봇 보조 수술 내비게이션까지 다룹니다. 이는 고장 예지 및 건전성 관리(PHM), 산업용 로봇 고장 진단, 무영상 내비게이션 무릎 인공관절 수술, 병렬 매니퓰레이터 모델링, 설명 가능한 열화상 인공지능 연구 경험을 기반으로 합니다.",
 };
@@ -28,6 +28,7 @@ const PI = {
   role: "Principal Investigator, ICS Lab",
   photo: "muhammad-sohail.jpg", // add your photo with this file name
   links: {
+    university: "https://pure.dongguk.edu/en/persons/muhammad-sohail/",
     scholar: "https://scholar.google.com/citations?user=x-c_mFsAAAAJ&hl=en",
     orcid: "https://orcid.org/0000-0002-6902-9384",
     linkedin: "https://www.linkedin.com/in/skilkhan/",
@@ -77,16 +78,7 @@ const PI = {
 
 /* People — grouped by degree. status: "current" | "alumni"
    group: "postdoc" | "phd" | "ms" | "undergrad" */
-const PEOPLE = [
-  { name: "Mohad Tanveer", group: "phd", status: "current", photo: "mohad-tanveer.jpg",
-    topic: "", email: "" },
-  { name: "Muhammad Umar Elahi", group: "phd", status: "current", photo: "muhammad-umar-elahi.jpg",
-    topic: "", email: "" },
-  { name: "Muhammad Muzammil Azad", group: "phd", status: "alumni", photo: "muhammad-muzammil-azad.jpg",
-    topic: "", now: "" },
-  { name: "Jun Young Kim", group: "ms", status: "alumni", photo: "jun-young-kim.jpg",
-    topic: "", now: "" },
-];
+const PEOPLE = [];
 
 const RESEARCH = [
   {
@@ -146,8 +138,8 @@ const RESEARCH = [
    status: optional, e.g. "Under review", "Registered", "Accepted"
    metrics: optional badge text (journals)
    tags:   research ids from RESEARCH above
-   Names listed in LAB_MEMBERS are highlighted automatically. */
-const LAB_MEMBERS = ["Muhammad Sohail", "Mohad Tanveer", "Muhammad Umar Elahi", "Muhammad Muzammil Azad", "Jun Young Kim"];
+   Highlight only current members listed on the People page. */
+const LAB_MEMBERS = PEOPLE.filter((person) => person.status === "current").map((person) => person.name);
 
 const dbpia = (n) => `https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE${n}`;
 
@@ -305,7 +297,7 @@ const NEWS = [
   { date: "2026", tag: "Lab", text: "Prof. Muhammad Sohail appointed Professor; the ICS Lab launches with a focus on digital twins and collaborative robots." },
   { date: "2026", tag: "Paper", text: "Explainable ensemble learning for human age prediction from a new clinical full-body thermal imaging dataset published in <em>Journal of Clinical Medicine</em>." },
   { date: "2026.05", tag: "Talk", text: "Presented explainable-AI interpretation of age estimation from full-body infrared thermography at KSME 2026, Yeosu." },
-  { date: "2026.05", tag: "Paper", text: "Ph.D. student Mohad Tanveer's work on trustworthy ML for lithium-ion battery state-of-health estimation published in <em>Mathematics</em>." },
+  { date: "2026.05", tag: "Paper", text: "<em>Mathematics</em> published our study on estimating lithium-ion battery health with machine learning and mathematical modelling." },
   { date: "2026.05", tag: "Paper", text: "Review of explainable machine learning in medical thermography published in <em>Mathematics</em>." },
   { date: "2026.03", tag: "Paper", text: "Review on digital twins for engine structural integrity published in <em>Journal of Computational Design and Engineering</em> (IF 6.1)." },
   { date: "2026", tag: "Paper", text: "CAD-based analysis and experimental validation of registration errors in imageless TKA published in <em>Journal of Clinical Medicine</em>." },

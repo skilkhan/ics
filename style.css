@@ -98,6 +98,12 @@ p { margin: 0 0 1em; }
 .pi-big { font-size: 2rem; margin-bottom: .2em; }
 .pi-title { color: var(--accent); font-weight: 600; }
 .link-row { display: flex; gap: 8px; flex-wrap: wrap; }
+.pi-card + .link-row { margin-top: 16px; }
+@media (max-width: 420px) {
+  .pi-card { gap: 14px; padding: 16px; }
+  .pi-card .avatar.lg { width: 68px; }
+  .pi-card > div:last-child { min-width: 0; overflow-wrap: anywhere; }
+}
 .bio { font-size: 1.08rem; max-width: 860px; }
 .cv-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px 56px; margin-top: 24px; }
 .cv-block h2 { font-size: 1.25rem; padding-bottom: .4em; border-bottom: 2px solid var(--line); }

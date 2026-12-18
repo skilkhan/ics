@@ -123,6 +123,12 @@
   const pageHead = (title, sub = "") =>
     `<section class="page-head"><div class="wrap"><h1>${title}</h1>${sub ? `<p>${sub}</p>` : ""}</div></section>`;
 
+  const profileSources = () => `
+    <p class="link-row">
+      ${PI.links.university ? ext(PI.links.university, "Dongguk profile", "btn ghost sm") : ""}
+      ${PI.links.orcid ? ext(PI.links.orcid, "ORCID", "btn ghost sm") : ""}
+    </p>`;
+
   const main = $("main");
 
   /* ---------- Pages ---------- */
@@ -159,9 +165,9 @@
           <div class="two-col">
             <div>
               <p class="kicker">About the lab</p>
-              <h2>Welcome</h2>
+              <h2>Robotics and digital twins</h2>
               <p class="lead">${esc(LAB.welcome)}</p>
-              <p class="ko">${esc(LAB.welcomeKo)}</p>
+              <p class="ko" lang="ko">${esc(LAB.welcomeKo)}</p>
             </div>
             <aside>
               <a class="pi-card" href="muhammad-sohail">
@@ -173,6 +179,7 @@
                   <span class="more">View profile →</span>
                 </div>
               </a>
+              ${profileSources()}
               <div class="highlights">
                 <p class="kicker">Recent honours</p>
                 ${awards.map((a) => `<div class="hl"><span class="hl-year">${esc(a.year.slice(0, 4))}</span><span>${esc(a.text.split(" — ")[0])}<small>${esc((a.text.split(" — ")[1] || "").replace(/^“[^”]*”,\s*/, ""))}</small></span></div>`).join("")}
@@ -218,6 +225,7 @@
       const block = (title, html, cls = "") => (html ? `<section class="cv-block ${cls}"><h2>${title}</h2>${html}</section>` : "");
       const L = PI.links;
       const links = [
+        L.university && ext(L.university, "Dongguk profile", "btn ghost sm"),
         L.scholar && ext(L.scholar, "Google Scholar", "btn ghost sm"),
         L.orcid && ext(L.orcid, "ORCID", "btn ghost sm"),
         L.linkedin && ext(L.linkedin, "LinkedIn", "btn ghost sm"),
@@ -277,15 +285,23 @@
           const ps = PEOPLE.filter((p) => p.status === status && p.group === g);
           return ps.length ? `<section class="people-group"><h3 class="group-title">${labels[g]}</h3><div class="people-grid">${ps.map(person).join("")}</div></section>` : "";
         }).join("");
-      main.innerHTML = pageHead("People", `Members of the ${esc(LAB.shortName)}, organised by degree.`) + `
+      const current = groups("current", GROUP);
+      const alumni = groups("alumni", ALUM);
+      main.innerHTML = pageHead("People", esc(LAB.name)) + `
         <section class="wrap section">
           <h2>Principal Investigator</h2>
           <a class="pi-card wide" href="muhammad-sohail">
             ${avatar(PI.photo, PI.name, "lg")}
-            <div><div class="pi-name">Prof. ${esc(PI.name)}</div><div class="muted">${esc(PI.title)} · ${esc(LAB.department)}</div><span class="more">View profile →</span></div>
+            <div>
+              <div class="pi-name">Prof. ${esc(PI.name)}</div>
+              <div class="muted">${esc(LAB.department)}<br>${esc(LAB.university)}</div>
+              <span class="mail">${esc(LAB.email)}</span>
+              <span class="more">View profile →</span>
+            </div>
           </a>
-          <h2 class="mt">Current Members</h2>${groups("current", GROUP)}
-          <h2 class="mt">Alumni</h2>${groups("alumni", ALUM)}
+          ${profileSources()}
+          ${current ? '<h2 class="mt">Current Members</h2>' + current : ""}
+          ${alumni ? '<h2 class="mt">Alumni</h2>' + alumni : ""}
         </section>
         <section class="wrap section pt0">${recruiting()}</section>`;
     },
@@ -316,7 +332,8 @@
       const types = [["all", "All", PUBLICATIONS.length], ["journal", "Journals", journals.length], ["conference", "Conferences", conferences.length], ["patent", "Patents", patents.length]].filter(([, , n]) => n);
       const years = [...new Set(PUBLICATIONS.map((p) => p.year))].sort((a, b) => b - a);
       const order = { journal: 0, conference: 1, patent: 2 };
-      main.innerHTML = pageHead("Publications", `<strong class="me">Bold</strong> = Prof. Sohail · <span class="member">underlined</span> = lab members · J = journal, C = conference, P = patent`) + `
+      const memberKey = LAB_MEMBERS.length ? ' · <span class="member">underlined</span> = lab members' : "";
+      main.innerHTML = pageHead("Publications", `<strong class="me">Bold</strong> = Prof. Sohail${memberKey} · J = journal, C = conference, P = patent`) + `
         <section class="wrap section">
           <div class="filters">
             <div class="seg" role="tablist">${types.map(([t, l, n], i) => `<button data-type="${t}" ${i === 0 ? 'class="on"' : ""}>${l} <span>${n}</span></button>`).join("")}</div>
