@@ -15,19 +15,19 @@
 
   /* ---------- Header ---------- */
   const NAV = [
-    ["index.html", "Home", "home"],
-    ["news.html", "News", "news"],
-    ["professor.html", "Professor", "professor"],
-    ["people.html", "People", "people"],
-    ["research.html", "Research", "research"],
-    ["publications.html", "Publications", "publications"],
-    ["contact.html", "Contact", "contact"],
+    ["./", "Home", "home"],
+    ["news", "News", "news"],
+    ["muhammad-sohail", "Professor", "professor"],
+    ["people", "People", "people"],
+    ["research", "Research", "research"],
+    ["publications", "Publications", "publications"],
+    ["contact", "Contact", "contact"],
   ];
   const header = document.createElement("header");
   header.className = "site-header";
   header.innerHTML = `
     <div class="wrap header-inner">
-      <a class="brand" href="index.html" aria-label="${esc(LAB.shortName)} home">
+      <a class="brand" href="./" aria-label="${esc(LAB.shortName)} home">
         <span class="brand-mark" aria-hidden="true">${esc(LAB.shortName.charAt(0))}</span>
         <span class="brand-text"><strong>${esc(LAB.shortName)}</strong><small>${esc(LAB.university)}</small></span>
       </a>
@@ -143,8 +143,8 @@
             <p class="hero-ko">${esc(LAB.nameKo)}</p>
             <p class="hero-tag">${esc(LAB.tagline)}</p>
             <div class="hero-actions">
-              <a class="btn primary" href="research.html">Explore our research</a>
-              <a class="btn ghost" href="contact.html">Join the lab</a>
+              <a class="btn primary" href="research">Explore our research</a>
+              <a class="btn ghost" href="contact">Join the lab</a>
             </div>
             <dl class="stats">
               <div><dt>${journals.filter(published).length}</dt><dd>Journal articles</dd></div>
@@ -164,7 +164,7 @@
               <p class="ko">${esc(LAB.welcomeKo)}</p>
             </div>
             <aside>
-              <a class="pi-card" href="professor.html">
+              <a class="pi-card" href="muhammad-sohail">
                 ${avatar(PI.photo, PI.name, "lg")}
                 <div>
                   <div class="pi-name">Prof. ${esc(PI.name)}</div>
@@ -186,7 +186,7 @@
             <p class="kicker">What we do</p>
             <h2>Research Focus</h2>
             <div class="cards">${RESEARCH.map((r) => `
-              <a class="card${r.current ? " featured" : ""}" href="research.html#${r.id}">
+              <a class="card${r.current ? " featured" : ""}" href="research#${r.id}">
                 <span class="card-icon">${icon(r.icon)}</span>
                 ${r.current ? `<span class="badge award">Current focus</span>` : ""}
                 <h3>${esc(r.title)}</h3>
@@ -198,11 +198,11 @@
 
         <section class="wrap section two-col">
           <div>
-            <div class="section-head"><h2>News</h2><a class="more" href="news.html">All news →</a></div>
+            <div class="section-head"><h2>News</h2><a class="more" href="news">All news →</a></div>
             ${newsList(NEWS.slice(0, 5))}
           </div>
           <div>
-            <div class="section-head"><h2>Recent Publications</h2><a class="more" href="publications.html">All →</a></div>
+            <div class="section-head"><h2>Recent Publications</h2><a class="more" href="publications">All →</a></div>
             <ol class="pubs compact">${journals.filter(published).slice(0, 4).map((p) => pubItem(p, { noId: true })).join("")}</ol>
           </div>
         </section>
@@ -221,7 +221,7 @@
         L.scholar && ext(L.scholar, "Google Scholar", "btn ghost sm"),
         L.orcid && ext(L.orcid, "ORCID", "btn ghost sm"),
         L.linkedin && ext(L.linkedin, "LinkedIn", "btn ghost sm"),
-        `<a class="btn ghost sm" href="publications.html">Publications</a>`,
+        `<a class="btn ghost sm" href="publications">Publications</a>`,
       ].filter(Boolean).join("");
       main.innerHTML = pageHead("Professor") + `
         <section class="wrap section">
@@ -267,7 +267,7 @@
           <h3>${esc(p.name)}</h3>
           <div class="degree">${(p.status === "current" ? "" : "Former ") + LABEL[p.group]}</div>
           ${p.topic ? `<p>${esc(p.topic)}</p>` : ""}
-          ${n ? `<a class="pcount" href="publications.html?q=${encodeURIComponent(p.name)}">View publications →</a>` : ""}
+          ${n ? `<a class="pcount" href="publications?q=${encodeURIComponent(p.name)}">View publications →</a>` : ""}
           ${p.now ? `<p class="muted">Now: ${esc(p.now)}</p>` : ""}
           ${p.email ? `<a href="mailto:${esc(p.email)}">${esc(p.email)}</a>` : ""}
         </article>`;
@@ -280,7 +280,7 @@
       main.innerHTML = pageHead("People", `Members of the ${esc(LAB.shortName)}, organised by degree.`) + `
         <section class="wrap section">
           <h2>Principal Investigator</h2>
-          <a class="pi-card wide" href="professor.html">
+          <a class="pi-card wide" href="muhammad-sohail">
             ${avatar(PI.photo, PI.name, "lg")}
             <div><div class="pi-name">Prof. ${esc(PI.name)}</div><div class="muted">${esc(PI.title)} · ${esc(LAB.department)}</div><span class="more">View profile →</span></div>
           </a>
