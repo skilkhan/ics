@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 120" width="620" height="120" role="img" aria-labelledby="t d">
+  <title id="t">ICS Lab — Intelligent Condition-monitoring &amp; Simulation Lab</title>
+  <desc id="d">Logo: a navy rounded square with a teal signal waveform and its dotted simulated twin, beside the wordmark ICS LAB and the full lab name.</desc>
+  <g transform="translate(0,8) scale(1.625)">
+    <rect x="2" y="2" width="60" height="60" rx="14" fill="#0b1f3a"/>
+    <path d="M10 26 H19 L23 15 L29 38 L34 20 L38 30 L41 26 H54" fill="none" stroke="#2bb3b1" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M10 42 H19 L23 31 L29 54 L34 36 L38 46 L41 42 H54" fill="none" stroke="#8fe0de" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="0.1 5.2" opacity="0.95"/>
+  </g>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+    <text x="128" y="64" font-size="54" font-weight="800" fill="#0b1f3a" letter-spacing="2">ICS<tspan dx="16" fill="#0e7c7b">LAB</tspan></text>
+    <text x="130" y="96" font-size="17" font-weight="600" fill="#4b5563" letter-spacing="0.5">Intelligent Condition-monitoring &amp; Simulation Lab</text>
+  </g>
+</svg>

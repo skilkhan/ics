@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research · ICS Lab</title>
+<meta name="description" content="Research directions of ICS Lab: digital twins of industrial robots, PHM and anomaly detection, and explainable health biomarkers and medical-device engineering.">
+<meta name="theme-color" content="#0b1f3a">
+<meta property="og:title" content="Research · ICS Lab">
+<meta property="og:description" content="Research directions of ICS Lab: digital twins of industrial robots, PHM and anomaly detection, and explainable health biomarkers and medical-device engineering.">
+<meta property="og:type" content="website">
+<meta name="robots" content="index,follow">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">
+      <img src="assets/img/logo-mark.svg" alt="" width="44" height="44">
+      <span class="brand-text">
+        <span class="brand-name">ICS <span>LAB</span></span>
+        <span class="brand-sub">Intelligent Condition-monitoring &amp; Simulation Lab</span>
+      </span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="bars" aria-hidden="true"></span>Menu
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+      <ul><li><a href="index.html">Home</a></li><li><a href="research.html" aria-current="page">Research</a></li><li><a href="projects.html">Projects</a></li><li><a href="people.html">People</a></li><li><a href="publications.html">Publications</a></li><li><a href="contact.html">Contact</a></li></ul>
+    </nav>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+
+<section class="page-head"><div class="container"><h1>Research</h1><p>Digital twins, prognostics and health management, and anomaly detection — for machines, devices and people.</p></div></section>
+<section class="section">
+  <div class="container">
+    <article class="pillar" id="digital-twins">
+      <div>
+        <span class="pill">Core direction</span>
+        <h2>Digital twins of industrial robots</h2>
+        <p>A digital twin is a simulation model that runs alongside a physical machine and is kept consistent with it through measured data. We build twins of industrial robot manipulators that combine kinematic and dynamic models with data-driven components, so that quantities which are hard or expensive to measure can be estimated, and faults can be studied in simulation before they occur in the field.</p>
+        <ul>
+          <li>Kinematic and dynamic modelling of serial and parallel manipulators</li>
+          <li>Model calibration and updating from joint current, position and vibration data</li>
+          <li>Simulation-based fault injection to generate training data for diagnosis models</li>
+          <li>Virtual sensing and model-based residual generation</li>
+        </ul>
+        <p><a href="publications.html">Related publications →</a></p>
+      </div>
+      <div class="pillar-art"><svg viewBox="0 0 420 220" role="img" aria-labelledby="a1t"><title id="a1t">Diagram: a physical robot on the left exchanges sensor data and model updates with its simulated twin on the right.</title>
+<rect width="420" height="220" fill="#f5f7fa" rx="12"/>
+<g stroke="#0b1f3a" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M40 180h100"/><path d="M90 180v-50l35-45 30 20 25-40"/><circle cx="90" cy="130" r="6" fill="#fff"/><circle cx="125" cy="85" r="6" fill="#fff"/><circle cx="155" cy="105" r="6" fill="#fff"/><circle cx="180" cy="65" r="6" fill="#fff"/>
+</g>
+<g stroke="#0e7c7b" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6">
+ <path d="M260 180h100"/><path d="M300 180v-50l35-45 30 20 25-40"/>
+</g>
+<g fill="#fff" stroke="#0e7c7b" stroke-width="3"><circle cx="300" cy="130" r="6"/><circle cx="335" cy="85" r="6"/><circle cx="365" cy="105" r="6"/><circle cx="390" cy="65" r="6"/></g>
+<g font-family="Arial, sans-serif" font-size="13" fill="#4b5563"><text x="55" y="205">Physical robot</text><text x="275" y="205">Digital twin</text></g>
+<g stroke="#0e7c7b" stroke-width="2.5" fill="#0e7c7b"><path d="M195 95h50" fill="none"/><path d="M243 89l10 6-10 6z"/><path d="M245 125h-50" fill="none"/><path d="M197 119l-10 6 10 6z"/></g>
+<g font-family="Arial, sans-serif" font-size="12" fill="#0e7c7b" text-anchor="middle"><text x="222" y="86">sensor data</text><text x="222" y="146">model updates</text></g>
+</svg></div>
+    </article>
+
+    <article class="pillar" id="phm">
+      <div>
+        <span class="pill">Core direction</span>
+        <h2>Prognostics, health management &amp; anomaly detection</h2>
+        <p>PHM asks three questions about a system: is it healthy, what is wrong, and how long will it last? We work on data-driven answers that remain usable in practice — methods that need little or no labelled fault data, that explain their decisions, and that transfer across machines and operating conditions.</p>
+        <ul>
+          <li>Unsupervised fault diagnosis of industrial robots (e.g. density-based clustering)</li>
+          <li>Anomaly detection from multivariate time series</li>
+          <li>Explainable and trustworthy machine learning for state-of-health estimation (e.g. lithium-ion batteries)</li>
+          <li>Structural health monitoring of composite structures with lightweight transfer learning</li>
+        </ul>
+        <p><a href="publications.html">Related publications →</a></p>
+      </div>
+      <div class="pillar-art"><svg viewBox="0 0 420 220" role="img" aria-labelledby="a2t"><title id="a2t">Chart: a vibration signal that is steady at first, then drifts; an anomaly region is highlighted near the end.</title>
+<rect width="420" height="220" fill="#f5f7fa" rx="12"/>
+<rect x="300" y="30" width="90" height="150" fill="#0e7c7b" opacity="0.12"/>
+<path d="M30 180H390M30 180V30" stroke="#9aa5b1" stroke-width="2" fill="none"/>
+<path d="M30 110c10-20 20 20 30 0s20-20 30 0 20 20 30 0 20-20 30 0 20 20 30 0 20-20 30 0 20 20 30 0 20-30 30-5 20 40 30 0 20-60 30-20 20 70 30 10" stroke="#0b1f3a" stroke-width="3" fill="none" stroke-linecap="round"/>
+<g font-family="Arial, sans-serif" font-size="12" fill="#4b5563"><text x="308" y="50">anomaly</text><text x="330" y="200">time</text><text x="18" y="24">signal</text></g>
+</svg></div>
+    </article>
+
+    <article class="pillar" id="biomarkers">
+      <div>
+        <span class="pill">Applied direction</span>
+        <h2>Health biomarkers &amp; medical devices</h2>
+        <p>The same condition-monitoring mindset applies to the human body and to the devices used to treat it. We study explainable machine-learning analysis of full-body infrared thermography to identify region-specific thermal features associated with ageing, and we draw on the group's earlier work on imageless navigation for computer-assisted knee arthroplasty when designing monitoring and verification methods for medical devices.</p>
+        <ul>
+          <li>Thermal biomarker discovery and interpretable age estimation from clinical thermal imaging</li>
+          <li>Explainable ensemble learning for medical imaging data</li>
+          <li>Registration-error analysis and navigation algorithms for computer-assisted surgery (earlier work)</li>
+        </ul>
+        <div class="notice"><p>This work is academic research. Nothing on this site is a medical device, a diagnostic tool or medical advice.</p></div>
+        <p><a href="publications.html">Related publications →</a></p>
+      </div>
+      <div class="pillar-art"><svg viewBox="0 0 420 220" role="img" aria-labelledby="a3t"><title id="a3t">Diagram: a simplified human silhouette with regions of interest marked, feeding into an explainable model that outputs a biomarker estimate.</title>
+<rect width="420" height="220" fill="#f5f7fa" rx="12"/>
+<g fill="#b7c3d2"><circle cx="90" cy="45" r="18"/><rect x="72" y="68" width="36" height="70" rx="12"/><rect x="60" y="72" width="12" height="55" rx="6"/><rect x="108" y="72" width="12" height="55" rx="6"/><rect x="74" y="138" width="14" height="60" rx="6"/><rect x="92" y="138" width="14" height="60" rx="6"/></g>
+<g fill="none" stroke="#0e7c7b" stroke-width="2.5" stroke-dasharray="4 3"><rect x="66" y="25" width="48" height="42" rx="8"/><rect x="60" y="70" width="60" height="60" rx="8"/></g>
+<g stroke="#0e7c7b" stroke-width="2.5" fill="#0e7c7b"><path d="M140 110h45" fill="none"/><path d="M183 104l10 6-10 6z"/></g>
+<rect x="200" y="70" width="110" height="80" rx="12" fill="#fff" stroke="#0b1f3a" stroke-width="2.5"/>
+<g font-family="Arial, sans-serif" font-size="13" fill="#0b1f3a" text-anchor="middle"><text x="255" y="104">explainable</text><text x="255" y="122">ML model</text></g>
+<g stroke="#0e7c7b" stroke-width="2.5" fill="#0e7c7b"><path d="M315 110h25" fill="none"/><path d="M338 104l10 6-10 6z"/></g>
+<g font-family="Arial, sans-serif" font-size="12" fill="#4b5563" text-anchor="middle"><text x="380" y="98">biomarker</text><text x="380" y="114">estimate</text><text x="90" y="212">thermal image</text></g>
+</svg></div>
+    </article>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h2>ICS Lab</h2>
+        <p>Intelligent Condition-monitoring &amp; Simulation Lab<br>Department of Mechanical, Robotics and Energy Engineering, Dongguk University-Seoul, 30, Pildong-ro 1-gil, Jung-gu, Seoul 04620, Republic of Korea</p>
+        <p>Email: <a href="mailto:sohail@dgu.ac.kr">sohail@dgu.ac.kr</a></p>
+      </div>
+      <div>
+        <h2>Site</h2>
+        <ul><li><a href="index.html">Home</a></li><li><a href="research.html">Research</a></li><li><a href="projects.html">Projects</a></li><li><a href="people.html">People</a></li><li><a href="publications.html">Publications</a></li><li><a href="contact.html">Contact</a></li></ul>
+      </div>
+      <div>
+        <h2>Legal</h2>
+        <ul>
+          <li><a href="terms.html">Terms of use</a></li>
+          <li><a href="cookies.html">Cookie policy</a></li>
+          <li><a href="accessibility.html">Accessibility statement</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span id="year">2026</span> ICS Lab, Dongguk University-Seoul. All rights reserved.</span>
+      <span>This site sets no cookies and uses no analytics.</span>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
