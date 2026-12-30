@@ -14,7 +14,7 @@ no third-party embeds. Upload the files as they are.
 | `people.html` | Principal investigator and members |
 | `publications.html` | Journal articles, conference papers, patents (with type filter) |
 | `contact.html` | Address, email, information for applicants |
-| `terms.html`, `cookies.html`, `accessibility.html` | Legal and accessibility pages (linked from every footer); the privacy note is a single line at the end of `contact.html` |
+| `accessibility.html` | Accessibility statement (linked from every footer). Copyright, cookie and privacy notices are two lines in the footer plus one line at the end of `contact.html` — no separate legal pages, as is usual for academic lab sites |
 | `404.html` | Custom not-found page (GitHub Pages serves it automatically) |
 | `assets/css/style.css` | Single stylesheet |
 | `assets/js/main.js` | Mobile menu, publication filter, footer year (site works without it) |
@@ -62,14 +62,14 @@ All links inside the site are relative, so it works at any address.
 - **Phone number:** deliberately not published (spam/privacy). Add it on `contact.html` if you wish.
 - **Openings:** `contact.html` and `index.html` currently say there are no open positions. Edit those two
   sentences when you start recruiting.
-- **Legal pages:** change the "Last updated" date whenever you edit them. If you ever add analytics,
-  a contact form, embedded maps/videos or external fonts, read `LEGAL-CHECKLIST.md` first — those
-  change the cookie and privacy position of the site (a fuller privacy policy would then be needed).
+- **Legal notices:** the footer text lives in every HTML file (search for `footer-notice`). If you ever add
+  analytics, a contact form, embedded maps/videos or external fonts, read `LEGAL-CHECKLIST.md` first — those
+  would make a real privacy/cookie page necessary.
 
 ## Quality checks already performed
 
 - HTML structure: valid nesting, one `<h1>` per page, no duplicate ids, no broken internal links.
-- Accessibility: axe-core audit (WCAG 2.1 A/AA + best practices) — 0 violations on all 10 pages;
+- Accessibility: axe-core audit (WCAG 2.1 A/AA + best practices) — 0 violations on all 8 pages;
   keyboard navigation and skip link tested; all text/background pairs ≥ 4.5:1 contrast.
 - Responsive layout tested at 1280 px and 390 px widths.
 - JavaScript disabled: all content still visible; filter buttons simply do nothing.
