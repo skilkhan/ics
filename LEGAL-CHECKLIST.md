@@ -15,7 +15,7 @@ Legend: ✅ done in the delivered files · ⚠️ applies — action needed by y
 | 5 | Only necessary data | Yes | ✅ Site collects nothing. Contact page states there are no openings, so no application data is solicited. PI's personal phone number was deliberately **not** published | Delete applicant emails/CVs once decisions are made |
 | 6 | Analytics tracking | Considered | ✅ None installed, by design. Footer states "no cookies, no analytics" | If you want visitor counts later, prefer a cookieless, privacy-friendly tool and update items 1, 3, 4 |
 | 7 | Third-party embeds | Considered | ✅ None. No Google Maps (text address + link to university site instead), no videos, no external fonts (system fonts only), no social widgets. Every request goes to your own site only | Keep it that way, or revisit items 1, 3, 4 |
-| 8 | Site accessible | Yes — Korean Disability Discrimination Act expects web accessibility (KWCAG); WCAG 2.1 AA targeted | ✅ Semantic landmarks, skip link, keyboard-operable menu and filters with visible focus, reduced-motion support, works without JavaScript, responsive to 390 px. axe-core audit: 0 violations on all 8 pages. `accessibility.html` published and linked from every footer | When you add photos, write real `alt` text (see README) |
+| 8 | Site accessible | Yes — Korean Disability Discrimination Act expects web accessibility (KWCAG); WCAG 2.1 AA targeted | ✅ Semantic landmarks, skip link, keyboard-operable menu and filters with visible focus, reduced-motion support, works without JavaScript, responsive to 390 px. axe-core audit: 0 violations on all 7 pages. Footer invites assistive-technology users to email if anything is hard to use (no separate statement page, by the PI's choice) | When you add photos, write real `alt` text (see README) |
 | 9 | Alt text | Yes | ✅ Every `<img>` has `alt`; decorative logo mark in header is `alt=""`; every inline SVG diagram has `<title>` describing it; decorative hero graphic is `aria-hidden` | Same as above for new images |
 | 10 | Colour contrast | Yes | ✅ All 14 text/background combinations measured: minimum 4.67:1, most above 7:1 (WCAG AA needs 4.5:1) | If you change colours, re-check |
 | 11 | Keyboard-friendly forms | ➖ No forms exist (contact is by email link) | ✅ The only interactive controls — menu button and filter buttons — are native `<button>` elements with `aria-expanded` / `aria-pressed` states and Escape-to-close | If you add a contact form, use labelled inputs and a visible error message; see item 4 for the privacy consequences |
@@ -50,8 +50,7 @@ Legend: ✅ done in the delivered files · ⚠️ applies — action needed by y
    evidence (certificates) in case of a query.
 9. **Trademarks.** Names of societies, journals and publishers appear only to identify sources
    (nominative use); no logos of third parties are used. Keep it that way.
-10. **Accessibility of linked PDFs.** External publisher pages and DBpia PDFs may not be accessible;
-    this is disclosed in `accessibility.html` as a known limitation.
+10. **Accessibility of linked PDFs.** External publisher pages and DBpia PDFs may not be accessible; this is outside your control and is normal for a publication list.
 11. **Fonts.** The site uses the visitor's system fonts, so no font licence is needed and no font
     service receives visitor data. If you want a custom font, self-host one with an open licence
     (e.g. SIL OFL) rather than linking to Google Fonts.
@@ -60,7 +59,6 @@ Legend: ✅ done in the delivered files · ⚠️ applies — action needed by y
 
 ## Maintenance habits that keep the site "legit"
 
-- Change the "Last updated" date on the accessibility page whenever you edit it.
 - Re-run an accessibility check (e.g. the free axe DevTools browser extension) after larger edits.
 - Verify external links once a year; publisher URLs change.
 - Never paste text, images or figures from other websites without checking the licence.
